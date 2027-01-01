@@ -788,14 +788,14 @@ body:has(.patents-list) .back-link{margin-bottom:10px}
   background: #fff;
 }
 #personal .printing-home-media img {
-  width: 88%;
+  width: 81%;
   height: auto;
   margin-inline: auto;
   object-fit: contain;
 }
 .printing-project-photo {
-  width: 88%;
-  max-width: 780px;
+  width: 81%;
+  max-width: 720px;
   margin: 0;
 }
 .printing-project-photo img {
