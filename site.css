@@ -772,3 +772,36 @@ body:has(.patents-list) .back-link{margin-bottom:10px}
   .wood-grid figure:nth-child(2) img,
   .wood-grid figure:nth-child(3) img{transform:translateY(18px)}
 }
+
+
+/* 3D printing: a full-width personal project card, stacked on mobile. */
+#personal .printing-home-card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+}
+#personal .printing-home-media {
+  height: auto;
+  min-height: 0;
+  padding: 22px 26px;
+  background: #fff;
+}
+#personal .printing-home-media img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.printing-project-photo {
+  max-width: 900px;
+  margin: 0;
+}
+.printing-project-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 900px) {
+  #personal .printing-home-card { grid-template-columns: minmax(0, 1fr); }
+  #personal .printing-home-media { padding: 18px 26px 0; }
+}
